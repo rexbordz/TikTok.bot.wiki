@@ -43,9 +43,9 @@ After launching Streamer.bot:
 - TikTok.bot should start automatically in the background
 - A toast notification should pop up in the bottom-right of the screen if everything was done correctly
 
-<img width="359" height="127" alt="image" src="https://github.com/user-attachments/assets/673bdff6-ae2a-42de-8e78-3ba6e4bbdd5c" />
+   <img width="359" height="127" alt="image" src="https://github.com/user-attachments/assets/673bdff6-ae2a-42de-8e78-3ba6e4bbdd5c" />
 
 ### Next Step
 
-Proceed to the Configuration page to connect your TikTok account and start receiving events.
+Proceed to the [Configuration](https://github.com/rexbordz/TikTok.bot/wiki/Configuration) page to connect your TikTok account and start receiving events.
 
