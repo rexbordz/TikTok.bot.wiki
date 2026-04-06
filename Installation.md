@@ -34,7 +34,7 @@ Download the latest release here:
 
 5. Click `Import`
 
-   <img width="723" height="649" alt="image" src="https://github.com/user-attachments/assets/136ccd12-92c0-4e0c-903b-ed280d212e8d" />
+   <img width="700" height="629" alt="image" src="https://github.com/user-attachments/assets/addf54bf-f57d-452d-9c36-1b52ce9a5ccd" />
 6. Restart Streamer.bot
 
 ## Verify Installation
