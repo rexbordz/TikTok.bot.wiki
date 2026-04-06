@@ -1,6 +1,6 @@
+## TikTok.bot
 <img width="720" height="200" alt="TikTok-bot-banner" src="https://github.com/user-attachments/assets/c8cf7b90-d909-4d4c-a101-683c54ff5481" />
 
-## TikTok.bot
 ### Bringing Purple and Blue to the Eighth Note!
 TikTok.bot is a local bridge that connects TikTok LIVE events to Streamer.bot in real time. It turns chat, follows, gifts, and Super Fan events into custom triggers for automation and overlays.
 
