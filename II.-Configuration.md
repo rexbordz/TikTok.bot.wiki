@@ -89,7 +89,7 @@ If something goes wrong, you can restore the default settings using `config-exam
 
 ## Next Step
 
-Now that TikTok.bot is configured, proceed to the [Triggers](https://github.com/rexbordz/TikTok.bot/wiki/Triggers) page to learn how events are exposed and how to use them in Streamer.bot.
+Now that TikTok.bot is configured, proceed to the [Triggers](https://github.com/rexbordz/TikTok.bot/wiki/III.-Triggers) page to learn how events are exposed and how to use them in Streamer.bot.
 
 
 
