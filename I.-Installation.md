@@ -47,5 +47,5 @@ After launching Streamer.bot:
 
 ## Next Step
 
-Proceed to the [Configuration](https://github.com/rexbordz/TikTok.bot/wiki/Configuration) page to connect your TikTok account and start receiving events.
+Proceed to the [Configuration](https://github.com/rexbordz/TikTok.bot/wiki/II.-Configuration) page to connect your TikTok account and start receiving events.
 
