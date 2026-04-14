@@ -73,11 +73,11 @@ There are two types of gift event triggers in the gift category:
 | Argument        | Type    | Description |
 |-----------------|---------|-------------|
 | defaultPattern  | string  | Default formatted message pattern from TikTok display text |
-| repeatEnd       | number  | Indicates whether the gift combo has ended (normalized to number) |
+| repeatEnd       | number  | Indicates whether the gift combo has ended (`0` = false, `1` = true) |
 | repeatCount     | number  | Number of times the gift has been repeated |
 | comboCount      | number  | Current combo count for the gift |
 | giftImageUrl    | string  | URL of the gift image |
-| describe        | string  | Description text of the gift |
+| describe        | string  | Description text of the gift (`Sent {giftName}`) |
 | giftId          | number  | Unique identifier of the gift |
 | giftType        | number  | Type of gift (e.g., 1 = repeatable/combo gift) |
 | diamondCount    | number  | Diamond/coin value of the gift |
