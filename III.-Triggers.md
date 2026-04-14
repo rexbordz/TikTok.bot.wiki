@@ -49,8 +49,8 @@ Triggered when a user sends a message in the chat.
 | topViewerRank               | number  | The user's top viewer rank, if present in badges |
 | gifterLevel                 | number  | The user's gifter level, if present in badges |
 | clubMemberLevel             | number  | The user's club member level, if present in badges |
-| badges                      | array   | Filtered list of the user's TikTok badges |
-| emotes                      | array   | Filtered list of emotes included in the chat message |
+| badges                      | array   | Array list of the user's TikTok badges |
+| emotes                      | array   | Array list of emotes included in the chat message |
 ---
 
 ### Gift
@@ -91,7 +91,7 @@ There are two types of gift event triggers in the gift category:
 | topViewerRank   | number  | The user's top viewer rank, if present in badges |
 | gifterLevel     | number  | The user's gifter level, if present in badges |
 | clubMemberLevel | number  | The user's club member level, if present in badges |
-| badges          | array   | Filtered list of the user's TikTok badges |
+| badges          | array   | Array list of the user's TikTok badges |
 ---
 
 ### Follow
@@ -106,7 +106,7 @@ Triggered when a user follows the stream.
 | topViewerRank  | number  | The user's top viewer rank, if present in badges |
 | gifterLevel    | number  | The user's gifter level, if present in badges |
 | clubMemberLevel| number  | The user's club member level, if present in badges |
-| badges         | array   | Filtered list of the user's TikTok badges |
+| badges         | array   | Array list of the user's TikTok badges |
 
 ---
 
@@ -124,7 +124,7 @@ Triggered when a user sends likes to the stream.
 | topViewerRank   | number  | The user's top viewer rank, if present in badges |
 | gifterLevel     | number  | The user's gifter level, if present in badges |
 | clubMemberLevel | number  | The user's club member level, if present in badges |
-| badges          | array   | Filtered list of the user's TikTok badges |
+| badges          | array   | Array list of the user's TikTok badges |
 
 ---
 
@@ -141,7 +141,7 @@ Triggered when a user shares the stream.
 | topViewerRank   | number  | The user's top viewer rank, if present in badges |
 | gifterLevel     | number  | The user's gifter level, if present in badges |
 | clubMemberLevel | number  | The user's club member level, if present in badges |
-| badges          | array   | Filtered list of the user's TikTok badges |
+| badges          | array   | Array list of the user's TikTok badges |
 
 ---
 
@@ -158,7 +158,7 @@ Triggered when a user joins the stream.
 | topViewerRank   | number  | The user's top viewer rank, if present in badges |
 | gifterLevel     | number  | The user's gifter level, if present in badges |
 | clubMemberLevel | number  | The user's club member level, if present in badges |
-| badges          | array   | Filtered list of the user's TikTok badges |
+| badges          | array   | Array list of the user's TikTok badges |
 
 ---
 
@@ -174,7 +174,7 @@ Triggered every 2 seconds with stream statistics updates.
 | ranksList     | array   | List of ranked users with coin counts and profile info |
 | popularity    | number  | Popularity metric of the stream |
 | totalUser     | number  | Total number of users in the room |
-| anonymous     | boolean | Whether the viewer count includes anonymous users |
+| anonymous     | number  | Number of viewers that are not logged in |
 
 ---
 
@@ -200,8 +200,8 @@ Triggered when a message is pinned in the stream.
 | topViewerRank               | number  | The user's top viewer rank, if present in badges |
 | gifterLevel                 | number  | The user's gifter level, if present in badges |
 | clubMemberLevel             | number  | The user's club member level, if present in badges |
-| badges                      | array   | Filtered list of the user's TikTok badges |
-| emotes                      | array   | Filtered list of emotes included in the pinned message |
+| badges                      | array   | Array list of the user's TikTok badges |
+| emotes                      | array   | Array list of emotes included in the pinned message |
 
 ---
 
@@ -218,7 +218,7 @@ Triggered when a user is recognized as a Super Fan.
 | topViewerRank   | number  | The user's top viewer rank, if present in badges |
 | gifterLevel     | number  | The user's gifter level, if present in badges |
 | clubMemberLevel | number  | The user's club member level, if present in badges |
-| badges          | array   | Filtered list of the user's TikTok badges |
+| badges          | array   | Array list of the user's TikTok badges |
 
 ---
 
@@ -237,10 +237,10 @@ Triggered when a super fan box received.
 | topViewerRank      | number  | The user's top viewer rank, if present in badges |
 | gifterLevel        | number  | The user's gifter level, if present in badges |
 | clubMemberLevel    | number  | The user's club member level, if present in badges |
-| badges             | array   | Filtered list of the user's TikTok badges |
+| badges             | array   | Array list of the user's TikTok badges |
 
 ---
 
 ## Next Step
 
-Want to build custom overlays or widgets? Check out the [WebSocket API](https://github.com/rexbordz/TikTok.bot/wiki/Websocket-API) page.
+Want to build custom overlays or widgets? Check out the [WebSocket Integration](https://github.com/rexbordz/TikTok.bot/wiki/IV.-WebSocket-Integration) page.
